@@ -1,0 +1,61 @@
+body {
+    background-color: #000;
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.PreguntasFrecuentes {
+    width: 90%;
+    max-width: 600px;
+}
+
+h3 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+details {
+    border-bottom: 1px solid #444;
+    padding: 10px 0;
+}
+
+details p {
+    margin: 10px 0 0;
+    font-size: 15px;
+    color: #ccc;
+}
+
+summary {
+    cursor: pointer;
+    font-size: 17px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+}
+
+
+/*CHATGPT*/
+    /* Ocultar el triángulo por defecto */
+summary::-webkit-details-marker {
+    display: none;
+}
+
+    /* Símbolo "+" y "-" */
+summary::after {
+    content: "+";
+    font-size: 1.2rem;
+}
+
+details[open] summary::after {
+    content: "−";
+}
+/*CHATGPT*/
+
+
