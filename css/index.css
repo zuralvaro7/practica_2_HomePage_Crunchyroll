@@ -1,7 +1,7 @@
 body {
     background-color: #000;
     color: white;
-    font-family: Arial, sans-serif;
+    font-family: Lato, Helvetica Neue, helvetica, sans-serif; 
     display: flex;
     justify-content: center;
     align-items: center;
@@ -11,29 +11,29 @@ body {
 
 .PreguntasFrecuentes {
     width: 90%;
-    max-width: 600px;
+    max-width: 700px;
 }
 
-h3 {
+h3 { /*Encabezado h3 "Preguntas Frecuentes"*/
     text-align: center;
-    font-size: 32px;
+    font-size: 45px;
     margin-bottom: 20px;
 }
 
 details {
-    border-bottom: 1px solid #444;
+    border-bottom: 1px solid #ffffff; /*Linea de separación*/
     padding: 10px 0;
 }
 
-details p {
+details p { /*Letra Interior Summary parrafo*/
     margin: 10px 0 0;
-    font-size: 15px;
-    color: #ccc;
+    font-size: 18px;
+    color: #ffffff; 
 }
 
-summary {
+summary { /*Letra Exterior "Summary"*/
     cursor: pointer;
-    font-size: 17px;
+    font-size: 25px;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -50,12 +50,11 @@ summary::-webkit-details-marker {
     /* Símbolo "+" y "-" */
 summary::after {
     content: "+";
-    font-size: 1.2rem;
+    font-weight: normal; /*tamaño del símbolo*/
+    
 }
 
 details[open] summary::after {
     content: "−";
 }
 /*CHATGPT*/
-
-
