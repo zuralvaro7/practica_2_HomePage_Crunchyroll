@@ -1,6 +1,26 @@
 body {
+    margin:0;
     background-color: #000;
     font-family: Lato, Helvetica Neue, helvetica, sans-serif;
     color: white;
     font-weight: 400;
+    height: 100%;
+    
+}
+html {
+    font-size: 16px
+}
+.titulo{
+    margin-bottom:.70rem;
+}
+h1, h2, h3, h4, h5, h6 {
+    margin:0;
+}
+h2{
+    display:block;
+    margin-block-start: 0.83em;
+    margin-block-end: 0.83em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
 }
