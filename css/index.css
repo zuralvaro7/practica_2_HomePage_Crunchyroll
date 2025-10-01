@@ -5,14 +5,20 @@ body {
     color: white;
     
 }
+::selection{
+    background: #23252b;
+    color: #ff640a;
+}
 .texto-velo{
     color:#DADADA;
 }
 
 .card{
     background:fixed;
+    width: 10rem;
+    display:grid;
 }
-.card h5{
+.card-title{
     color:white;
 }
 .card-text{
@@ -21,10 +27,14 @@ body {
 a{
     text-decoration: none;
 }
-a :hover{
 
+.carousel-inner{
+    padding: 6rem;
 }
-
+.carousel-item{
+    margin:20px;
+    
+}
 
 /* X-Small devices (portrait phones, less than 576px)*/
 /* No media query for `xs` since this is the default in Bootstrap*/
