@@ -15,8 +15,14 @@ body {
 .card h5{
     color:white;
 }
+.card-text{
+    color:#a0a0a0;
+}
+a{
+    text-decoration: none;
+}
 a :hover{
-    
+
 }
 
 
