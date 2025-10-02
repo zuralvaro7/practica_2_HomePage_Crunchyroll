@@ -1,5 +1,4 @@
 body {
-    margin:0;
     background-color: #000;
     font-family: Lato, Helvetica Neue, helvetica, sans-serif;
     color: white;
@@ -12,46 +11,65 @@ body {
 .texto-velo{
     color:#DADADA;
 }
-
 .card{
     background:fixed;
-    width: 10rem;
-    display:grid;
+    width: 8rem;
+    margin: .05rem;
+}
+.card-body{
+    padding: 0;
+    padding-top: 0.5rem;
+    text-align: start;
 }
 .card-title{
     color:white;
+    font-size: .875rem;
 }
 .card-text{
     color:#a0a0a0;
+
 }
 a{
     text-decoration: none;
-}
-
-.carousel-inner{
-    padding: 6rem;
-}
-.carousel-item{
-    margin:20px;
+    color: inherit;
     
 }
-
+.card img{
+    border-radius: 0;
+}
+.ps-0{
+    padding-left: 10rem !important;
+}
+.titulo{
+    max-width: 1.75rem;
+    font-weight: 700;
+    letter-spacing: -.0313rem;
+    
+}
 /* X-Small devices (portrait phones, less than 576px)*/
 /* No media query for `xs` since this is the default in Bootstrap*/
 
 /* Small devices (landscape phones, 576px and up)*/
 @media (min-width: 576px) {
-
+    .titulo {
+        max-width: 2.1rem;
+    }
 }
 
 /* Medium devices (tablets, 768px and up)*/
 @media (min-width: 768px) {
-
+    .titulo {
+        max-width: 3.25rem;
+    }
 }
 
 /* Large devices (desktops, 992px and up)*/
 @media (min-width: 992px) {
-
+    .titulo {
+        /* margin: auto;
+        max-width: 100%; */
+        max-width: 3.25rem;
+    }
 }
 
 /* X-Large devices (large desktops, 1200px and up) */
