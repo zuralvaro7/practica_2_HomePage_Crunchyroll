@@ -5,13 +5,12 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    min-height: 100vh;
     margin: 0;
 }
 
 .PreguntasFrecuentes {
-    width: 90%;
     max-width: 700px;
+    width: 90%;
 }
 
 h3 { /*Encabezado h3 "Preguntas Frecuentes"*/
@@ -22,10 +21,10 @@ h3 { /*Encabezado h3 "Preguntas Frecuentes"*/
 
 details {
     border-bottom: 1px solid #ffffff; /*Linea de separación*/
-    padding: 10px 0;
+    padding: 20px 0;
 }
 
-details p { /*Letra Interior Summary parrafo*/
+details p { /*Letra Interior Summary ---> parrafo*/
     margin: 10px 0 0;
     font-size: 18px;
     color: #ffffff; 
