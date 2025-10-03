@@ -27,12 +27,13 @@ body {
 }
 .card-text{
     color:#a0a0a0;
-
 }
 a{
     text-decoration: none;
     color: inherit;
-    
+}
+a :hover{
+    color: #ff640a  ;
 }
 .card img{
     border-radius: 0;
@@ -41,34 +42,79 @@ a{
     padding-left: 10rem !important;
 }
 .titulo{
-    max-width: 1.75rem;
+    font-size: 1.75rem;
     font-weight: 700;
-    letter-spacing: -.0313rem;
+    margin: 0px 0px 12px;
+}
+.texto{
     
 }
+.texto-velo{
+    margin: 0px 0px 36px;
+}
+.caja-velo{
+    padding: 0px 20px;
+}
+
+
 /* X-Small devices (portrait phones, less than 576px)*/
 /* No media query for `xs` since this is the default in Bootstrap*/
 
 /* Small devices (landscape phones, 576px and up)*/
 @media (min-width: 576px) {
     .titulo {
-        max-width: 2.1rem;
+        margin: 0px 0.1px 12px;
+        font-size: 2.1rem;
+    }
+    .texto {
+        font-size: 1rem;
+    }
+
+    .texto-velo {
+        
+    }
+
+    .caja-velo {
+        
     }
 }
 
 /* Medium devices (tablets, 768px and up)*/
 @media (min-width: 768px) {
     .titulo {
-        max-width: 3.25rem;
+        margin: 0px 20px 12px;
+        font-size: 2.125rem;
+    }
+    .texto {
+        font-size: 1.125rem;
+    }
+
+    .texto-velo {
+        margin: 0px 114px 56px;
+    }
+
+    .caja-velo {
+        padding: 0px 40px;
     }
 }
 
 /* Large devices (desktops, 992px and up)*/
 @media (min-width: 992px) {
     .titulo {
-        /* margin: auto;
-        max-width: 100%; */
-        max-width: 3.25rem;
+        /* margin: 0px 230px 12px; */
+        margin:auto;
+        font-size: 3.375rem;
+    }
+    .texto {
+        font-size: 1.125rem;
+    }
+    .texto-velo {
+        margin: 0px 324px 56px;
+    }
+    .caja-velo {
+        /* margin: 0px 140px; */
+        margin:auto;
+        padding: 0px 40px;
     }
 }
 
