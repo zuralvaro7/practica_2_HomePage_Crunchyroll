@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Practica 2</title>
+    <link rel="stylesheet" href="D:\Programacion\Crunchyroll-Bold.woff2" as="font" type="font/woff2">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="css/index.css">
@@ -16,149 +17,135 @@
         <section class="velo_antes">
             <div class="row text-center mb-0 caja-velo">
                 <div class="col-12">
-                    <h2 class="fw-bold titulo">Velo antes que nadie</h2>
+                    <h2 class="fw-bold titulo" style="font-family: woff2;">Velo antes que nadie</h2>
                     <p class="texto texto-velo">Disfruta de temporadas completas de los mejores animes, de simulcasts, de
                         series exclusivas ¡y más!</p>
                 </div>
             </div>
-            <div class="row mt-n8 ps-0">
+            <div class="row ps-custom">
                 <!-- carusel de imagenes -->
-                <div id="carouselDeAnimes" class="carousel slide" data-bs-wrap="false">
+                <div id="carouselDeAnimes" class="carousel slide" data-bs-wrap="false" data-bs-ride="false">
                     <div class="carousel-inner">
                         <div class="carousel-item active">
-                            <div class="row">
+                            <div class="d-flex justify-content-center">
+
                                 <!-- 1 -->
-                                <div class="col-sm-6 col-md-3 col-lg-2">
                                     <a href="#">
-                                        <div class="card" >
-                                            <img src="img/carrusel/gachiakuta.jpg" class="card-img-top">
+                                        <div class="card m-2" >
+                                            <img src="img/carrusel/gachiakuta.jpg" class="card-img-top d-block">
                                             <div class="card-body">
                                                 <h5 class="card-title">Gachiakuta</h5>
                                                 <p class="card-text">Sub | Dob</p>
                                             </div>
                                         </div>
                                     </a>
-                                </div>
                                 <!-- 2 -->
-                                <div class="col-sm-6 col-md-3 col-lg-2">
                                     <a href="#">
-                                        <div class="card" >
-                                            <img src="img/carrusel/kaijuN8.jpg" class="card-img-top">
+                                        <div class="card m-2" >
+                                            <img src="img/carrusel/kaijuN8.jpg" class="card-img-top d-block">
                                             <div class="card-body">
                                                 <h5 class="card-title">Kaiju No.8</h5>
                                                 <p class="card-text">Sub | Dob</p>
                                             </div>
                                         </div>
                                     </a>
-                                </div>
                                 <!-- 3 -->
-                                <div class="col-sm-6 col-md-3 col-lg-2">
                                     <a href="#">
-                                        <div class="card" >
-                                            <img src="img/carrusel/dandadan.jpg" class="card-img-top">
+                                        <div class="card m-2" >
+                                            <img src="img/carrusel/dandadan.jpg" class="card-img-top d-block">
                                             <div class="card-body">
                                                 <h5 class="card-title">DAN DA DAN</h5>
                                                 <p class="card-text">Sub | dub</p>
                                             </div>
                                         </div>
                                     </a>
-                                </div>
                                 <!-- 4 -->
-                                <div class="col-sm-6 col-md-3 col-lg-2">
                                     <a href="#">
-                                        <div class="card" >
-                                            <img src="img/carrusel/onePiece.jpg" class="card-img-top">
+                                        <div class="card m-2" >
+                                            <img src="img/carrusel/onePiece.jpg" class="card-img-top d-block">
                                             <div class="card-body">
                                                 <h5 class="card-title">One Piece</h5>
                                                 <p class="card-text">Subtitulado</p>
                                             </div>
                                         </div>
                                     </a>
-                                </div>
                                 <!-- 5 -->
-                                <div class="col-sm-6 col-md-3 col-lg-2">
                                     <a href="#">
-                                        <div class="card" >
-                                            <img src="img/carrusel/apocalypseBringerMynoghra.jpg" class="card-img-top">
+                                        <div class="card m-2" >
+                                            <img src="img/carrusel/apocalypseBringerMynoghra.jpg" class="card-img-top d-block">
                                             <div class="card-body">
                                                 <h5 class="card-title">Apocalypse Bringer Mynoghra</h5>
                                                 <p class="card-text">Subtitulado</p>
                                             </div>
                                         </div>
                                     </a>
-                                </div>
                                 <!-- 6 -->
-                                <div class="col-sm-6 col-md-3 col-lg-2">
                                     <a href="#">
-                                        <div class="card" >
-                                            <img src="img/carrusel/clevatess.jpg" class="card-img-top">
+                                        <div class="card m-2" >
+                                            <img src="img/carrusel/clevatess.jpg" class="card-img-top d-block">
                                             <div class="card-body">
                                                 <h5 class="card-title">Clevatess</h5>
                                                 <p class="card-text">Sub | Dob</p>
                                             </div>
                                         </div>
                                     </a>
-                                </div>
                             </div>
                         </div>
-
                         <div class="carousel-item">
-                            <div class="row">
+                            <div class="d-flex justify-content-center">
                                 <!-- 1 -->
-                                <div class="col-sm-6 col-md-3 col-lg-2">
                                     <a href="#">
-                                        <div class="card" >
-                                            <img src="img/carrusel/theWaterMagician.jpg" class="card-img-top">
+                                        <div class="card m-2" >
+                                            <img src="img/carrusel/theWaterMagician.jpg" class="card-img-top d-block">
                                             <div class="card-body">
                                                 <h5 class="card-title">The Water Magician</h5>
                                                 <p class="card-text">Sub | Dub</p>
                                             </div>
                                         </div>
                                     </a>
-                                </div>
                                 <!-- 2 -->
-                                <div class="col-sm-6 col-md-3 col-lg-2">
+                                
                                     <a href="#">
-                                        <div class="card" >
-                                            <img src="img/carrusel/myDress-UpDarling.jpg" class="card-img-top">
+                                        <div class="card m-2" >
+                                            <img src="img/carrusel/myDress-UpDarling.jpg" class="card-img-top d-block">
                                             <div class="card-body">
                                                 <h5 class="card-title">My Dress-Up Darling</h5>
                                                 <p class="card-text">Sub | Dob</p>
                                             </div>
                                         </div>
                                     </a>
-                                </div>
+                                
                                 <!-- 3 -->
-                                <div class="col-sm-6 col-md-3 col-lg-2">
+                                
                                     <a href="#">
-                                        <div class="card" >
-                                            <img src="img/carrusel/drStoneNewWorld.jpg" class="card-img-top">
+                                        <div class="card m-2" >
+                                            <img src="img/carrusel/drStoneNewWorld.jpg" class="card-img-top d-block">
                                             <div class="card-body">
                                                 <h5 class="card-title">Dr.STONE</h5>
                                                 <p class="card-text">Sub | Dob</p>
                                             </div>
                                         </div>
                                     </a>
-                                </div>
+                                
                                 <!-- 4 -->
-                                <div class="col-sm-6 col-md-3 col-lg-2">
+                                
                                     <a href="#">
-                                        <div class="card" >
+                                        <div class="card m-2" >
                                             <img src="img/carrusel/theRisingOfTheShieldHeroSeason4.jpg"
-                                                class="card-img-top">
+                                                class="card-img-top d-block">
                                             <div class="card-body">
                                                 <h5 class="card-title">The Rising of the Shield Hero</h5>
                                                 <p class="card-text">Sub | Dob</p>
                                             </div>
                                         </div>
                                     </a>
-                                </div>
+                                
                                 <!-- 5 -->
-                                <div class="col-sm-6 col-md-3 col-lg-2">
+                                
                                     <a href="#">
-                                        <div class="card" >
+                                        <div class="card m-2" >
                                             <img src="img/carrusel/iWasReincarnatedAsThe7thPrince.jpg"
-                                                class="card-img-top">
+                                                class="card-img-top d-block">
                                             <div class="card-body">
                                                 <h5 class="card-title">I Was Reincarnated as the 7th Prince so I Can
                                                     Take My Time Perfecting My Magical Ability</h5>
@@ -166,224 +153,218 @@
                                             </div>
                                         </div>
                                     </a>
-                                </div>
+                                
                                 <!-- 6 -->
-                                <div class="col-sm-6 col-md-3 col-lg-2">
+                                
                                     <a href="#">
-                                        <div class="card" >
-                                            <img src="img/carrusel/scoopedByAnS-Rank.jpg" class="card-img-top">
+                                        <div class="card m-2" >
+                                            <img src="img/carrusel/scoopedByAnS-Rank.jpg" class="card-img-top d-block">
                                             <div class="card-body">
                                                 <h5 class="card-title">Scooped Up by an S-Rank Adventurer!</h5>
                                                 <p class="card-text">Subtitulado</p>
                                             </div>
                                         </div>
                                     </a>
-                                </div>
                             </div>
                         </div>
-
                         <div class="carousel-item">
-                            <div class="row">
-
+                            <div class="d-flex justify-content-center">
                                 <!-- 1 -->
-                                <div class="col-sm-6 col-md-3 col-lg-2">
+                                
                                     <a href="#">
-                                        <div class="card" >
-                                            <img src="img/carrusel/tougenAnki.jpg" class="card-img-top">
+                                        <div class="card m-2" >
+                                            <img src="img/carrusel/tougenAnki.jpg" class="card-img-top d-block">
                                             <div class="card-body">
                                                 <h5 class="card-title">TOUGEN ANKI</h5>
                                                 <p class="card-text">Sub | Dob</p>
                                             </div>
                                         </div>
                                     </a>
-                                </div>
+                                
                                 <!-- 2 -->
-                                <div class="col-sm-6 col-md-3 col-lg-2">
+                                
                                     <a href="#">
-                                        <div class="card" >
-                                            <img src="img/carrusel/newSaga.jpg" class="card-img-top">
+                                        <div class="card m-2" >
+                                            <img src="img/carrusel/newSaga.jpg" class="card-img-top d-block">
                                             <div class="card-body">
                                                 <h5 class="card-title">New Saga</h5>
                                                 <p class="card-text">Sub | Dob</p>
                                             </div>
                                         </div>
                                     </a>
-                                </div>
+                                
                                 <!-- 3 -->
-                                <div class="col-sm-6 col-md-3 col-lg-2">
+                                
                                     <a href="#">
-                                        <div class="card" >
-                                            <img src="img/carrusel/secretOfTheSilentWitch.jpg" class="card-img-top">
+                                        <div class="card m-2" >
+                                            <img src="img/carrusel/secretOfTheSilentWitch.jpg" class="card-img-top d-block">
                                             <div class="card-body">
                                                 <h5 class="card-title">Secret of the Silent Witch</h5>
                                                 <p class="card-text"></p>
                                             </div>
                                         </div>
                                     </a>
-                                </div>
+                                
                                 <!-- 4 -->
-                                <div class="col-sm-6 col-md-3 col-lg-2">
+                                
                                     <a href="#">
-                                        <div class="card" >
-                                            <img src="img/carrusel/toBeHeroX.jpg" class="card-img-top">
+                                        <div class="card m-2" >
+                                            <img src="img/carrusel/toBeHeroX.jpg" class="card-img-top d-block">
                                             <div class="card-body">
                                                 <h5 class="card-title">TO BE HERO X</h5>
                                                 <p class="card-text">Sub | Dob</p>
                                             </div>
                                         </div>
                                     </a>
-                                </div>
+                                
                                 <!-- 5 -->
-                                <div class="col-sm-6 col-md-3 col-lg-2">
+                                
                                     <a href="#">
-                                        <div class="card" >
-                                            <img src="img/carrusel/lordOfMysteries.jpg" class="card-img-top">
+                                        <div class="card m-2" >
+                                            <img src="img/carrusel/lordOfMysteries.jpg" class="card-img-top d-block">
                                             <div class="card-body">
                                                 <h5 class="card-title">Lord of Mysteries</h5>
                                                 <p class="card-text">Sub | Dob</p>
                                             </div>
                                         </div>
                                     </a>
-                                </div>
+                                
                                 <!-- 6 -->
-                                <div class="col-sm-6 col-md-3 col-lg-2">
+                                
                                     <a href="#">
-                                        <div class="card" >
-                                            <img src="img/carrusel/uglymug,Epicfighter.jpg" class="card-img-top">
+                                        <div class="card m-2" >
+                                            <img src="img/carrusel/uglymug,Epicfighter.jpg" class="card-img-top d-block">
                                             <div class="card-body">
                                                 <h5 class="card-title">Uglymug,Epicfighter</h5>
                                                 <p class="card-text">Subtitulado</p>
                                             </div>
                                         </div>
                                     </a>
-                                </div>
                             </div>
                         </div>
-
                         <div class="carousel-item">
-                            <div class="row">
+                            <div class="d-flex justify-content-center">
                                 <!-- 1 -->
-                                <div class="col-sm-6 col-md-3 col-lg-2">
+                                
                                     <a href="#">
-                                        <div class="card" >
+                                        <div class="card m-2" >
                                             <img src="img/carrusel/dealingWithMikadonoSisterIsABrezze.jpg"
-                                                class="card-img-top">
+                                                class="card-img-top d-block">
                                             <div class="card-body">
                                                 <h5 class="card-title">Dealing with Mikadono Sisters Is a Breeze</h5>
                                                 <p class="card-text">Sub | Dob</p>
                                             </div>
                                         </div>
                                     </a>
-                                </div>
+                                
                                 <!-- 2 -->
-                                <div class="col-sm-6 col-md-3 col-lg-2">
+                                
                                     <a href="#">
-                                        <div class="card" >
+                                        <div class="card m-2" >
                                             <img src="img/carrusel/welcomeToTheOutcastsRestaurant.jpg"
-                                                class="card-img-top">
+                                                class="card-img-top d-block">
                                             <div class="card-body">
                                                 <h5 class="card-title">Welcome to the Outlast's Restaurant!</h5>
-                                                <p class="card-text">Subtiutlado</p>
+                                                <p class="card-text">Subtitulado</p>
                                             </div>
                                         </div>
                                     </a>
-                                </div>
+                                
                                 <!-- 3 -->
-                                <div class="col-sm-6 col-md-3 col-lg-2">
+                                
                                     <a href="#">
-                                        <div class="card" >
-                                            <img src="img/carrusel/betrothedToMySistersEx.jpg" class="card-img-top">
+                                        <div class="card m-2" >
+                                            <img src="img/carrusel/betrothedToMySistersEx.jpg" class="card-img-top d-block">
                                             <div class="card-body">
                                                 <h5 class="card-title">Betrothed to My Sister's Ex</h5>
                                                 <p class="card-text">Subtitulado</p>
                                             </div>
                                         </div>
                                     </a>
-                                </div>
+                                
                                 <!-- 4 -->
-                                <div class="col-sm-6 col-md-3 col-lg-2">
+                                
                                     <a href="#">
-                                        <div class="card" >
-                                            <img src="img/carrusel/rentAGirlfriend.jpg" class="card-img-top">
+                                        <div class="card m-2" >
+                                            <img src="img/carrusel/rentAGirlfriend.jpg" class="card-img-top d-block">
                                             <div class="card-body">
-                                                <h5 class="card-title">Rent-a-Girlfrend</h5>
+                                                <h5 class="card-title">Rent-a-Girlfriend</h5>
                                                 <p class="card-text">Sub | Dob</p>
                                             </div>
                                         </div>
                                     </a>
-                                </div>
+                                
                                 <!-- 5 -->
-                                <div class="col-sm-6 col-md-3 col-lg-2">
+                                
                                     <a href="#">
-                                        <div class="card" >
+                                        <div class="card m-2" >
                                             <img src="img/carrusel/theShyHeroAndTheAssassinPrincesses.jpg"
-                                                class="card-img-top">
+                                                class="card-img-top d-block">
                                             <div class="card-body">
                                                 <h5 class="card-title">The Shy Hero and the Assassin Princesses</h5>
                                                 <p class="card-text">Subtitulado</p>
                                             </div>
                                         </div>
                                     </a>
-                                </div>
+                                
                                 <!-- 6 -->
-                                <div class="col-sm-6 col-md-3 col-lg-2">
+                                
                                     <a href="#">
-                                        <div class="card" >
+                                        <div class="card m-2" >
                                             <img src="img/carrusel/privateTutorToTheDukesDaughter.jpg"
-                                                class="card-img-top">
+                                                class="card-img-top d-block">
                                             <div class="card-body">
                                                 <h5 class="card-title">Private Tutor to the Duke's Daughter</h5>
                                                 <p class="card-text">Subtitulado</p>
                                             </div>
                                         </div>
                                     </a>
-                                </div>
                             </div>
                         </div>
-
                         <div class="carousel-item">
-                            <div class="row">
+                            <div class="d-flex justify-content-center">
+                            
                                 <!-- 1 -->
-                                <div class="col-sm-6 col-md-3 col-lg-2">
+                                
                                     <a href="#">
-                                        <div class="card" >
-                                            <img src="img/carrusel/takopisOriginalSin.jpg" class="card-img-top">
+                                        <div class="card m-2" >
+                                            <img src="img/carrusel/takopisOriginalSin.jpg" class="card-img-top d-block">
                                             <div class="card-body">
                                                 <h5 class="card-title">Takopi's Original Sin</h5>
                                                 <p class="card-text">Subtitulado</p>
                                             </div>
                                         </div>
                                     </a>
-                                </div>
+                                
                                 <!-- 2 -->
-                                <div class="col-sm-6 col-md-3 col-lg-2">
+                                
                                     <a href="#">
-                                        <div class="card" >
-                                            <img src="img/carrusel/toilet-BoundHanako-Kun.jpg" class="card-img-top">
+                                        <div class="card m-2" >
+                                            <img src="img/carrusel/toilet-BoundHanako-Kun.jpg" class="card-img-top d-block">
                                             <div class="card-body">
                                                 <h5 class="card-title">Toilet-bound Hanako-kun</h5>
                                                 <p class="card-text">Sub | Dob</p>
                                             </div>
                                         </div>
                                     </a>
-                                </div>
+                                
                                 <!-- 3 -->
-                                <div class="col-sm-6 col-md-3 col-lg-2">
+                                
                                     <a href="#">
-                                        <div class="card" >
-                                            <img src="img/carrusel/theApothecaryDiaries.jpg" class="card-img-top">
+                                        <div class="card m-2" >
+                                            <img src="img/carrusel/theApothecaryDiaries.jpg" class="card-img-top d-block">
                                             <div class="card-body">
                                                 <h5 class="card-title">Los diarios de la boticaria</h5>
                                                 <p class="card-text">Sub | Dob</p>
                                             </div>
                                         </div>
                                     </a>
-                                </div>
+                                
                                 <!-- 4 -->
-                                <div class="col-sm-6 col-md-3 col-lg-2">
+                                
                                     <a href="#">
-                                        <div class="card" >
-                                            <img src="img/carrusel/rebornAsAVendingMachine.jpg" class="card-img-top">
+                                        <div class="card m-2" >
+                                            <img src="img/carrusel/rebornAsAVendingMachine.jpg" class="card-img-top d-block">
                                             <div class="card-body">
                                                 <h5 class="card-title"> Reborn as a Vending Machine, I Now Wander the
                                                     Dungeon</h5>
@@ -391,113 +372,114 @@
                                             </div>
                                         </div>
                                     </a>
-                                </div>
+                                
                                 <!-- 5 -->
-                                <div class="col-sm-6 col-md-3 col-lg-2">
+                                
                                     <a href="#">
-                                        <div class="card" >
+                                        <div class="card m-2" >
                                             <img src="img/carrusel/rascalDoesNotDreamOfSantaClaus.jpg"
-                                                class="card-img-top">
+                                                class="card-img-top d-block">
                                             <div class="card-body">
                                                 <h5 class="card-title">Rascal Does Not Dream of Bunny Girl Senpai</h5>
                                                 <p class="card-text">Sub | Dob</p>
                                             </div>
                                         </div>
                                     </a>
-                                </div>
+                                
                                 <!-- 6 -->
-                                <div class="col-sm-6 col-md-3 col-lg-2">
+                                
                                     <a href="#">
-                                        <div class="card" >
-                                            <img src="img/carrusel/aCoupleOfACuckoos.jpg" class="card-img-top">
+                                        <div class="card m-2" >
+                                            <img src="img/carrusel/aCoupleOfACuckoos.jpg" class="card-img-top d-block">
                                             <div class="card-body">
                                                 <h5 class="card-title">A Couple of Cuckoos</h5>
                                                 <p class="card-text">Sub | Dob</p>
                                             </div>
                                         </div>
                                     </a>
-                                </div>
                             </div>
                         </div>
-
                         <div class="carousel-item">
-                            <div class="row">
+                            <div class="d-flex justify-content-center">
+                            
                                 <!-- 1 -->
-                                <div class="col-sm-6 col-md-3 col-lg-2">
+                                
                                     <a href="#">
-                                        <div class="card" >
+                                        <div class="card m-2" >
                                             <img src="img/carrusel/watari-kuns_IsAboutToCollapse.jpg"
-                                                class="card-img-top">
+                                                class="card-img-top d-block">
                                             <div class="card-body">
                                                 <h5 class="card-title">Watari-kun's ****** Is about to Collapse</h5>
                                                 <p class="card-text">Sub | Dob</p>
                                             </div>
                                         </div>
                                     </a>
-                                </div>
+                                
                                 <!-- 2 -->
-                                <div class="col-sm-6 col-md-3 col-lg-2">
+                                
                                     <a href="#">
-                                        <div class="card" >
-                                            <img src="img/carrusel/onmyoKaitenReBirthVerse.jpg" class="card-img-top">
+                                        <div class="card m-2" >
+                                            <img src="img/carrusel/onmyoKaitenReBirthVerse.jpg" class="card-img-top d-block">
                                             <div class="card-body">
                                                 <h5 class="card-title">Onmyo Kaiten Re:Birth Verse</h5>
                                                 <p class="card-text">Sub | Dob</p>
                                             </div>
                                         </div>
                                     </a>
-                                </div>
+                                
                                 <!-- 3 -->
-                                <div class="col-sm-6 col-md-3 col-lg-2">
+                                
                                     <a href="#">
-                                        <div class="card" >
-                                            <img src="img/carrusel/grandBlueDreaming2.jpg" class="card-img-top">
+                                        <div class="card m-2" >
+                                            <img src="img/carrusel/grandBlueDreaming2.jpg" class="card-img-top d-block">
                                             <div class="card-body">
                                                 <h5 class="card-title">Grand Blue Dreaming</h5>
-                                                <p class="card-text">Subtiutlado</p>
+                                                <p class="card-text">Subtitulado</p>
                                             </div>
                                         </div>
                                     </a>
-                                </div>
+                                
                                 <!-- 4 -->
-                                <div class="col-sm-6 col-md-3 col-lg-2">
+                                
                                     <a href="#">
-                                        <div class="card" >
+                                        <div class="card m-2" >
                                             <img src="img/carrusel/culturalExchangeWithAGameCentreGirl.jpg"
-                                                class="card-img-top">
+                                                class="card-img-top d-block">
                                             <div class="card-body">
                                                 <h5 class="card-title">Cultural Exchange with a Game Centre Girl</h5>
                                                 <p class="card-text">Sub | Dob</p>
                                             </div>
                                         </div>
                                     </a>
-                                </div>
+                                
                                 <!-- 5 -->
-                                <div class="col-sm-6 col-md-3 col-lg-2">
+                                
                                     <a href="#">
-                                        <div class="card" >
-                                            <img src="img/carrusel/ruriRocks.jpg" class="card-img-top">
+                                        <div class="card m-2" >
+                                            <img src="img/carrusel/ruriRocks.jpg" class="card-img-top d-block">
                                             <div class="card-body">
                                                 <h5 class="card-title">Ruri Rocks</h5>
                                                 <p class="card-text">Subtitulado</p>
                                             </div>
                                         </div>
                                     </a>
-                                </div>
+                                
                                 <!-- 6 -->
-                                <div class="col-sm-6 col-md-3 col-lg-2">
+                                
                                     <a href="#">
-                                        <div class="card" >
-                                            <img src="img/carrusel/withYouAndTheRain.jpg" class="card-img-top">
+                                        <div class="card m-2" >
+                                            <img src="img/carrusel/withYouAndTheRain.jpg" class="card-img-top d-block">
                                             <div class="card-body">
                                                 <h5 class="card-title">With You and the Rain</h5>
                                                 <p class="card-text">Sub | Dob</p>
                                             </div>
                                         </div>
                                     </a>
-                                </div>
                             </div>
                         </div>
+                                
+                            
+                        
                     </div>
 
                     <button class="carousel-control-prev" type="button" data-bs-target="#carouselDeAnimes"
@@ -513,6 +495,8 @@
 
                 </div>
                 <!-- Fin Del carrusel -->
+                <hr>
+                <hr><hr>
 
 
             </div>
