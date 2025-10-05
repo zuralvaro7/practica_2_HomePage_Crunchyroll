@@ -10,6 +10,98 @@ body {
     color: #ff640a;
 }
 
+.consigue-mas {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+    margin: 0 auto;
+}
+
+.titulo {
+    font-size: 1.75rem;
+    font-weight: 700;
+}
+
+.consigue-mas .titulo {
+    margin-bottom: 1rem;
+}
+
+.subtitulo {
+    font-size: 1.125rem;
+}
+
+.consigue-mas .subtitulo {
+    margin: 0 auto 2.5rem;
+    line-height: 1.6;
+}
+
+.consigue-mas .titulo,
+.consigue-mas .subtitulo {
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.section-comprar-planes {
+    margin-bottom: 2.5rem;
+    margin-top: 1rem;
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.comprar-planes {
+    border-radius: 6.25rem;
+    background-color: #ff640a;
+    color: #000;
+    border: none;
+    padding: 0 16px;
+}
+
+.comprar-planes span {
+    font-size: 0.875rem;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 2.5rem;
+    gap: .25rem;
+    height: 2.5rem;
+    position: relative;
+}
+
+.flecha-arriba {
+    rotate: 180deg;
+    width: 1.5rem;
+}
+
+.consigue-mas .carousel {
+    position: relative;
+    width: 100%;
+    padding-left: 10rem;
+    padding-right: 10rem;
+    display: grid;
+}
+
+.consigue-mas .carousel-inner h4 {
+    margin-top: 1rem;
+    font-size: 0.875rem;
+    text-align: center;
+    color: #DADADA;
+}
+
+
+
+
+
+
+.consigue-mas .texto-inferior {
+    font-size: 0.875rem;
+    color: #ffffff;
+    margin-top: 1.5rem;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
 
 
 /* X-Small devices (portrait phones, less than 576px)*/
@@ -17,17 +109,62 @@ body {
 
 /* Small devices (landscape phones, 576px and up)*/
 @media (min-width: 576px) {
-    
+    .consigue-mas {
+        padding: 60px 20px;
+    }
+
+    .comprar-planes {
+        font-size: 1rem;
+        padding: 0 20px;
+    }
+
+    .titulo {
+        margin-bottom: 12px;
+        font-size: 2.1rem;
+    }
+
+    .texto {
+        font-size: 1rem;
+    }
 }
 
 /* Medium devices (tablets, 768px and up)*/
 @media (min-width: 768px) {
-    
+    .consigue-mas {
+        padding: 60px 20px;
+    }
+
+    .comprar-planes {
+        font-size: 1rem;
+        padding: 0px 16px;
+    }
+
+
+    .titulo {
+        margin: 0px 20px 12px;
+        font-size: 2.125rem;
+    }
+
+    .texto {
+        font-size: 1.125rem;
+    }
 }
 
 /* Large devices (desktops, 992px and up)*/
 @media (min-width: 992px) {
-    
+    .consigue-mas {
+        margin: auto;
+        padding: 60px 40px;
+    }
+
+    .titulo {
+        margin: auto;
+        font-size: 3.375rem;
+    }
+
+    .texto {
+        font-size: 1.125rem;
+    }
 }
 
 /* X-Large devices (large desktops, 1200px and up) */
