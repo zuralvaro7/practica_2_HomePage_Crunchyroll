@@ -11,12 +11,7 @@ body {
 .texto-velo{
     color:#DADADA;
 }
-.carousel-scroll{
-    display: flex;
-    overflow-x: auto;
-    scroll-behavior: smooth;
-    gap: 10px;
-}
+
 .card{
     background:transparent;
     width: 8rem;
@@ -133,6 +128,5 @@ a:hover{
 
 
 /* ------------------------------------------------------ */
-
 
 
