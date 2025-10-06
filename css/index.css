@@ -2,16 +2,18 @@ body {
     background-color: #000;
     font-family: Lato, Helvetica Neue, helvetica, sans-serif;
     color: white;
-    
 }
+
 ::selection{
     background: #23252b;
     color: #ff640a;
 }
+
 div{
     display: block;
     unicode-bidi: isolate;
 }
+
 .caja-velo{
     padding: 0px 20px;
 }
@@ -40,7 +42,6 @@ a:hover{
     color: #ff640a  ;
 }
 
-
 .slider-container {
     position: relative;
     overflow: hidden;
@@ -62,7 +63,6 @@ a:hover{
     flex: 0 0 calc(50% - 1rem);
     /* 6 por fila en PC */
     scroll-snap-align: start;
-    /* background: #222; */
     overflow: hidden;
     height: min-content;
 }
@@ -79,10 +79,12 @@ a:hover{
     padding: 0;
     padding-top: 0.5rem;
 }
+
 .card-title{
     color:white;
     font-size: .875rem;
 }
+
 .card-text{
     color:#a0a0a0;
     font-size: .875rem;
@@ -92,7 +94,6 @@ a:hover{
     position: absolute;
     top: 50%;
     transform: translateY(-50%);
-    /* background: rgba(0, 0, 0, 0.5); */
     background: transparent;
     border: none;
     color: white;
@@ -117,6 +118,57 @@ a:hover{
     background-color: rgba(35, 37, 43, 0.384);
 }
 
+.yaTienesSus .titulo {
+    font-size: 2.75rem;
+    font-weight: 800;
+    padding-bottom: 20px
+}
+
+.boton-iniciar-sesion {
+    background-color: transparent;
+    border: 2px solid #fff;
+    border-radius: 30px;
+    padding: 9px 0;
+    width: 220px;
+    max-width: 90%;
+    color: #fff;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.boton-iniciar-sesion:focus,
+.boton-iniciar-sesion:hover {
+    color: white;
+}
+
+.yaTienesSus .subtitulo {
+    margin-top: 15px;
+    font-size: 0.95rem;
+    color: #ccc;
+}
+
+a {
+    text-decoration: none;
+    color: #ff640a;
+    border: none;
+    transition: color .2s ease;
+}
+
+a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -130,15 +182,22 @@ a:hover{
         margin: 0px 0.1px 12px;
         font-size: 2.1rem;
     }
+
     .velo_antes .texto {
         font-size: 1rem;
     }
+    .yaTienesSus div {
+        margin: auto;
+        padding: 0px 20px;
+    }
 }
+
 @media (max-width: 576px) {
     .slider-btn {
         display: none !important;
     }
 }
+
 /* Medium devices (tablets, 768px and up)*/
 @media (min-width: 768px) {
     .velo_antes .caja-velo {
@@ -158,22 +217,34 @@ a:hover{
     .card-anime {
         flex: 0 0 calc(25% - 1rem);
     }
-    .slider-container{
-        padding:0px 40px;
+
+    .slider-container {
+        padding: 0px 40px;
+    }
+
+    .yaTienesSus .titulo {
+        margin: auto;
+    }
+
+    .yaTienesSus .div-h2 {
+        padding: 0px;
+    }
+
+    .yaTienesSus div {
+        margin: auto;
+        padding: 0px 40px;
     }
 }
 
 /* Large devices (desktops, 992px and up)*/
 @media (min-width: 992px) {
     .velo_antes .caja-velo {
-        /* margin: 0px 140px; */
-        margin:auto;
+        margin: auto;
         padding: 0px 40px;
     }
 
     .velo_antes .titulo {
-        /* margin: 0px 230px 12px; */
-        margin:0px 122px 12px;
+        margin: 0px 122px 12px;
         font-size: 3.375rem;
     }
 
@@ -182,36 +253,50 @@ a:hover{
         font-size: 1.125rem;
     }
 
-    .card-anime{
+    .card-anime {
         flex: 0 0 calc(16.66% - 1rem);
     }
-    .slider-container{
+
+    .slider-container {
         width: 70rem;
-        /* padding-left: 3rem;
-        padding-right: 2rem; */
+    }
+
+    .yaTienesSus .titulo {
+        margin: auto;
+    }
+
+    .yaTienesSus div {
+        margin: auto;
+        padding: 0px 40px;
+    }
+}
+
+/* X-Large devices (large desktops, 1000px and up) */
+@media (min-width: 1000px) {
+    .velo_antes .caja-velo {
+        /* margin: 0px 140px; */
+        margin: 0px 100px;
     }
 }
 
 /* X-Large devices (large desktops, 1200px and up) */
 @media (min-width: 1200px) {
     .velo_antes .caja-velo {
-            /* margin: 0px 140px; */
-            margin: 0px 100px;
-        }
-    
-        .velo_antes .titulo {
-            /* margin: 0px 230px 12px; */
-            margin: 0px 230px 12px;
-            font-size: 3.375rem;
-        }
-    
-        .velo_antes .subtitulo {
-            margin: 0px 324px 56px;
-            font-size: 1.125rem;
-        }
+        /* margin: 0px 140px; */
+        margin: 0px 12.5px;
+    }
+
+    .velo_antes .titulo {
+        /* margin: 0px 230px 12px; */
+        margin: 0px 230px 12px;
+        font-size: 3.375rem;
+    }
+
+    .velo_antes .subtitulo {
+        margin: 0px 324px 56px;
+        font-size: 1.125rem;
+    }
 }
 
 /* XX-Large devices (larger desktops, 1400px and up)*/
-@media (min-width: 1400px) {
-
-}
+@media (min-width: 1400px) {}
