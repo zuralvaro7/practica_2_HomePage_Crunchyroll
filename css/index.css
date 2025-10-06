@@ -1,6 +1,6 @@
 body {
     background-color: #000;
-    /* font-family: Lato, Helvetica Neue, helvetica, sans-serif; */
+    font-family: Lato, Helvetica Neue, helvetica, sans-serif;
     color: white;
     
 }
@@ -8,23 +8,76 @@ body {
     background: #23252b;
     color: #ff640a;
 }
-.texto-velo{
+div{
+    display: block;
+    unicode-bidi: isolate;
+}
+.caja-velo{
+    padding: 0px 20px;
+}
+
+.velo_antes .titulo{
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin: 0px 0px 12px;
+}
+
+.velo_antes .subtitulo{
+    margin: 0px 0px 36px;
+}
+
+.velo_antes .subtitulo{
     color:#DADADA;
 }
 
-.card{
-    background:transparent;
-    width: 8rem;
-    margin: .05rem;
-    /* flex: 0 0 180px; */
-    text-align: left;
-    display: flex;
-    align-items:center;
+a{
+    text-decoration: none;
+    color: inherit;
+    border: none;
 }
+
+a:hover{
+    color: #ff640a  ;
+}
+
+
+.slider-container {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.slider-track {
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    padding: 0rem;
+}
+
+.card-anime {
+    flex: 0 0 calc(50% - 1rem);
+    /* 6 por fila en PC */
+    scroll-snap-align: start;
+    /* background: #222; */
+    overflow: hidden;
+    height: min-content;
+}
+
+.card{
+    background: transparent;
+}
+
+.card, .card img {
+    border-radius: 0;
+}
+
 .card-body{
     padding: 0;
     padding-top: 0.5rem;
-    text-align: start;
 }
 .card-title{
     color:white;
@@ -32,33 +85,40 @@ body {
 }
 .card-text{
     color:#a0a0a0;
+    font-size: .875rem;
 }
-.card img{
+
+.slider-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    /* background: rgba(0, 0, 0, 0.5); */
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 2rem;
+    z-index: 10;
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
     border-radius: 0;
 }
-a{
-    text-decoration: none;
-    color: inherit;
-    border: none;
+
+.btn-prev {
+    left: 10px;
 }
-a:hover{
-    color: #ff640a  ;
+
+.btn-next {
+    right: 10px;
 }
-.ps-custom{
-    padding-left: 10rem !important;
-    padding-right: 10rem !important;
+
+.slider-btn:hover{
+    color: rgb(251, 251, 251);
+    background-color: rgba(35, 37, 43, 0.384);
 }
-.titulo{
-    font-size: 1.75rem;
-    font-weight: 700;
-    margin: 0px 0px 12px;
-}
-.texto-velo{
-    margin: 0px 0px 36px;
-}
-.caja-velo{
-    padding: 0px 20px;
-}
+
+
+
 
 
 /* X-Small devices (portrait phones, less than 576px)*/
@@ -66,67 +126,92 @@ a:hover{
 
 /* Small devices (landscape phones, 576px and up)*/
 @media (min-width: 576px) {
-    .titulo {
+    .velo_antes .titulo {
         margin: 0px 0.1px 12px;
         font-size: 2.1rem;
     }
-    .texto {
+    .velo_antes .texto {
         font-size: 1rem;
     }
 }
-
+@media (max-width: 576px) {
+    .slider-btn {
+        display: none !important;
+    }
+}
 /* Medium devices (tablets, 768px and up)*/
 @media (min-width: 768px) {
-    .titulo {
-        margin: 0px 20px 12px;
+    .velo_antes .caja-velo {
+        padding: 0px 40px;
+    }
+
+    .velo_antes .titulo {
+        margin: 0px 59px 12px;
         font-size: 2.125rem;
     }
-    .texto {
+
+    .velo_antes .subtitulo {
+        margin: 0px 59px 40px;
         font-size: 1.125rem;
     }
 
-    .texto-velo {
-        margin: 0px 114px 56px;
+    .card-anime {
+        flex: 0 0 calc(25% - 1rem);
     }
-
-    .caja-velo {
-        padding: 0px 40px;
+    .slider-container{
+        padding:0px 40px;
     }
 }
 
 /* Large devices (desktops, 992px and up)*/
 @media (min-width: 992px) {
-    .titulo {
-        /* margin: 0px 230px 12px; */
-        margin:auto;
-        font-size: 3.375rem;
-    }
-    .texto {
-        font-size: 1.125rem;
-    }
-    .texto-velo {
-        margin: 0px 324px 56px;
-    }
-    .caja-velo {
+    .velo_antes .caja-velo {
         /* margin: 0px 140px; */
         margin:auto;
         padding: 0px 40px;
+    }
+
+    .velo_antes .titulo {
+        /* margin: 0px 230px 12px; */
+        margin:0px 122px 12px;
+        font-size: 3.375rem;
+    }
+
+    .velo_antes .subtitulo {
+        margin: 0px 216px 56px;
+        font-size: 1.125rem;
+    }
+
+    .card-anime{
+        flex: 0 0 calc(16.66% - 1rem);
+    }
+    .slider-container{
+        width: 70rem;
+        /* padding-left: 3rem;
+        padding-right: 2rem; */
     }
 }
 
 /* X-Large devices (large desktops, 1200px and up) */
 @media (min-width: 1200px) {
-
+    .velo_antes .caja-velo {
+            /* margin: 0px 140px; */
+            margin: 0px 100px;
+        }
+    
+        .velo_antes .titulo {
+            /* margin: 0px 230px 12px; */
+            margin: 0px 230px 12px;
+            font-size: 3.375rem;
+        }
+    
+        .velo_antes .subtitulo {
+            margin: 0px 324px 56px;
+            font-size: 1.125rem;
+        }
 }
 
 /* XX-Large devices (larger desktops, 1400px and up)*/
 @media (min-width: 1400px) {
 
 }
-
-
-
-
-/* ------------------------------------------------------ */
-
-
