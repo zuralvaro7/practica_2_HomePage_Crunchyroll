@@ -1,4 +1,3 @@
-
 /**
  * Carrusel de la zona de "Consigue más con premium"
  */
