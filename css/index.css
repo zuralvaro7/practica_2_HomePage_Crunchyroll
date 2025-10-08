@@ -1,4 +1,41 @@
-body {
+/*
+    IMGINICIAL
+*/
+.fondoanime {
+  background: 
+    linear-gradient(to right, rgba(0, 0, 0, 1), rgba(0, 0, 0, 0)),
+    url('../img/anime.jpg') center center/cover no-repeat;
+height: 100vh;
+}
+/* Ajustes para pantallas pequeñas */
+@media (max-width: 768px) {
+  .fondoanime {
+    height: 50vh; /* menos altura */
+    background: 
+      linear-gradient(to right, rgba(0, 0, 0, 0.95), rgba(0, 0, 0, 0.7)),
+      url('../img/anime.jpg') center center/cover no-repeat;
+  }
+}
+body{
+    background-color: black!important;
+}
+.titulo-principal {
+  font-size: 4rem; /* Mucho más grande */
+  font-weight: 1000;
+  line-height: 1.2;
+}
+
+h3 {
+  line-height: 1.5;
+}
+
+.btn-naranja {
+  background-color: #F47521!important;
+  border: none;
+  padding: 15px 30px!important;
+  margin-top: 20px!important;
+  margin-bottom: 20px!important;
+}body {
     background-color: #000;
     font-family: Lato, Helvetica Neue, helvetica, sans-serif;
     color: white;
