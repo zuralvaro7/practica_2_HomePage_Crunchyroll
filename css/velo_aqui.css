@@ -117,7 +117,7 @@ a:hover {
 /* No media query for `xs` since this is the default in Bootstrap*/
 
 /* Small devices (landscape phones, 576px and up)*/
-@media (min-width: 576px) {
+@media (min-width: 576px) and (max-width: 576px) {
     .velo_antes .titulo {
         margin: 0px 0.1px 12px;
         font-size: 2.1rem;
@@ -125,12 +125,6 @@ a:hover {
 
     .velo_antes .texto {
         font-size: 1rem;
-    }
-}
-
-@media (max-width: 576px) {
-    .slider-btn {
-        display: none !important;
     }
 }
 
@@ -182,14 +176,6 @@ a:hover {
 
     .slider-container {
         width: 70rem;
-    }
-}
-
-/* X-Large devices (large desktops, 1000px and up) */
-@media (min-width: 1000px) {
-    .velo_antes .caja-velo {
-        /* margin: 0px 140px; */
-        margin: 0px 100px;
     }
 }
 
