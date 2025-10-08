@@ -1,0 +1,80 @@
+.yaTienesSus .titulo {
+    font-size: 2.75rem;
+    font-weight: 800;
+    padding-bottom: 20px
+}
+
+.boton-iniciar-sesion {
+    background-color: transparent;
+    border: 2px solid #fff;
+    border-radius: 30px;
+    padding: 9px 0;
+    width: 220px;
+    max-width: 90%;
+    color: #fff;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.boton-iniciar-sesion:focus,
+.boton-iniciar-sesion:hover {
+    color: white;
+}
+
+.yaTienesSus .subtitulo {
+    margin-top: 15px;
+    font-size: 0.95rem;
+    color: #ccc;
+}
+
+a {
+    text-decoration: none;
+    color: #ff640a;
+    border: none;
+    transition: color .2s ease;
+}
+
+a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+/* X-Small devices (portrait phones, less than 576px)*/
+/* No media query for `xs` since this is the default in Bootstrap*/
+
+/* Small devices (landscape phones, 576px and up)*/
+@media (min-width: 576px) {
+    .yaTienesSus div {
+        margin: auto;
+        padding: 0px 20px;
+    }
+}
+
+/* Medium devices (tablets, 768px and up)*/
+@media (min-width: 768px) {
+
+    .yaTienesSus .titulo {
+        margin: auto;
+    }
+
+    .yaTienesSus .div-h2 {
+        padding: 0px;
+    }
+
+    .yaTienesSus div {
+        margin: auto;
+        padding: 0px 40px;
+    }
+}
+
+/* Large devices (desktops, 992px and up)*/
+@media (min-width: 992px) {
+    .yaTienesSus .titulo {
+        margin: auto;
+    }
+
+    .yaTienesSus div {
+        margin: auto;
+        padding: 0px 40px;
+    }
+}

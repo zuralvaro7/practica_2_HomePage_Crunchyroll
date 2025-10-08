@@ -1,0 +1,22 @@
+.logo-movil {
+    height: 30px;
+    /* tamaño para móviles */
+}
+
+.logo-tablet {
+    height: 60px;
+    /* más grande para tablet/PC */
+}
+
+.btn-naranja {
+    background-color: #ff640a;
+    color: black;
+    font-weight: bold;
+    border-radius: 25px;
+    border: none;
+}
+
+.btn-naranja:hover {
+    background-color: #e65c00;
+    color: black;
+}

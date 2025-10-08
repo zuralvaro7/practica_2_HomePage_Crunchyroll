@@ -1,0 +1,213 @@
+::selection {
+    background: #23252b;
+    color: #ff640a;
+}
+
+div {
+    display: block;
+    unicode-bidi: isolate;
+}
+
+.caja-velo {
+    padding: 0px 20px;
+}
+
+.velo_antes .titulo {
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin: 0px 0px 12px;
+}
+
+.velo_antes .subtitulo {
+    margin: 0px 0px 36px;
+}
+
+.velo_antes .subtitulo {
+    color: #DADADA;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    border: none;
+}
+
+a:hover {
+    color: #ff640a;
+}
+
+.slider-container {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.slider-track {
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    padding: 0rem;
+}
+
+.card-anime {
+    flex: 0 0 calc(50% - 1rem);
+    /* 6 por fila en PC */
+    scroll-snap-align: start;
+    overflow: hidden;
+    height: min-content;
+}
+
+.card {
+    background: transparent;
+}
+
+.card,
+.card img {
+    border-radius: 0;
+}
+
+.card-body {
+    padding: 0;
+    padding-top: 0.5rem;
+}
+
+.card-title {
+    color: white;
+    font-size: .875rem;
+}
+
+.card-text {
+    color: #a0a0a0;
+    font-size: .875rem;
+}
+
+.slider-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 2rem;
+    z-index: 10;
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    border-radius: 0;
+}
+
+.btn-prev {
+    left: 10px;
+}
+
+.btn-next {
+    right: 10px;
+}
+
+.slider-btn:hover {
+    color: rgb(251, 251, 251);
+    background-color: rgba(35, 37, 43, 0.384);
+}
+
+/* X-Small devices (portrait phones, less than 576px)*/
+/* No media query for `xs` since this is the default in Bootstrap*/
+
+/* Small devices (landscape phones, 576px and up)*/
+@media (min-width: 576px) {
+    .velo_antes .titulo {
+        margin: 0px 0.1px 12px;
+        font-size: 2.1rem;
+    }
+
+    .velo_antes .texto {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .slider-btn {
+        display: none !important;
+    }
+}
+
+/* Medium devices (tablets, 768px and up)*/
+@media (min-width: 768px) {
+    .velo_antes .caja-velo {
+        padding: 0px 40px;
+    }
+
+    .velo_antes .titulo {
+        margin: 0px 59px 12px;
+        font-size: 2.125rem;
+    }
+
+    .velo_antes .subtitulo {
+        margin: 0px 59px 40px;
+        font-size: 1.125rem;
+    }
+
+    .card-anime {
+        flex: 0 0 calc(25% - 1rem);
+    }
+
+    .slider-container {
+        padding: 0px 40px;
+    }
+}
+
+/* Large devices (desktops, 992px and up)*/
+@media (min-width: 992px) {
+    .velo_antes .caja-velo {
+        margin: auto;
+        padding: 0px 40px;
+    }
+
+    .velo_antes .titulo {
+        margin: 0px 122px 12px;
+        font-size: 3.375rem;
+    }
+
+    .velo_antes .subtitulo {
+        margin: 0px 216px 56px;
+        font-size: 1.125rem;
+    }
+
+    .card-anime {
+        flex: 0 0 calc(16.66% - 1rem);
+    }
+
+    .slider-container {
+        width: 70rem;
+    }
+}
+
+/* X-Large devices (large desktops, 1000px and up) */
+@media (min-width: 1000px) {
+    .velo_antes .caja-velo {
+        /* margin: 0px 140px; */
+        margin: 0px 100px;
+    }
+}
+
+/* X-Large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) {
+    .velo_antes .caja-velo {
+        /* margin: 0px 140px; */
+        margin: 0px 12.5px;
+    }
+
+    .velo_antes .titulo {
+        /* margin: 0px 230px 12px; */
+        margin: 0px 230px 12px;
+        font-size: 3.375rem;
+    }
+
+    .velo_antes .subtitulo {
+        margin: 0px 324px 56px;
+        font-size: 1.125rem;
+    }
+}
