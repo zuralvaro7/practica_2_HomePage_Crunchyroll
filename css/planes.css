@@ -236,7 +236,7 @@ ul li {
     margin-bottom: 0.5em;
 }
 
-ul li::before {
+.planes ul li::before {
     content: "✔";
     /* tick */
     position: absolute;
