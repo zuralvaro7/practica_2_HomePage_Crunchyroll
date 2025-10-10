@@ -1,18 +1,18 @@
-.fondoanime {
+.hero .fondoanime {
     background:
         linear-gradient(to left, rgba(0, 0, 0, 1), rgba(0, 0, 0, 0)),
         url('../img/anime.jpg') center center/cover no-repeat;
     height: 100vh;
 }
 
-.titulo-principal {
+.hero .titulo-principal {
     font-size: 4rem;
     /* Mucho más grande */
     font-weight: 1000;
     line-height: 1.2;
 }
 
-h3 {
+.hero h3 {
     line-height: 1.5;
 }
 
@@ -32,7 +32,7 @@ h3 {
 
 /* Ajustes para pantallas pequeñas */
 @media (max-width: 768px) {
-    .fondoanime {
+    .hero .fondoanime {
         height: 50vh;
         /* menos altura */
         background:
