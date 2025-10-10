@@ -1,14 +1,4 @@
-body {
-    background-color: #000;
-    color: white;
-    font-family: Lato, Helvetica Neue, helvetica, sans-serif;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin: 0;
-}
-
-.PreguntasFrecuentes {
+.preguntasFrecuentes {
     max-width: 700px;
     width: 90%;
 }
