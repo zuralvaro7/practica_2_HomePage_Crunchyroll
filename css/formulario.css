@@ -1,0 +1,46 @@
+.form-container {
+    background-color: white;
+    padding: 3rem;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 400px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 1rem;
+    color: orangered;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: orangered;
+    font-weight: 600;
+}
+
+input, textarea, button {
+    width: 100%;
+    padding: 0.75rem;
+    margin-bottom: 1rem;
+    border: 1px solid orange;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: orangered;
+}
+
+button {
+    background-color: orangered;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: orange;
+}
