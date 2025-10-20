@@ -42,13 +42,13 @@
     border: 2px solid var(--orange);
     border-radius: 10px;
     padding: 2rem;
-    background-color: #111;
+    /* background-color: #111; */
     height: 100%;
 }
 
 .plan-popular {
     border: 2px solid var(--orange);
-    box-shadow: 0 0 15px rgba(244, 117, 33, 0.8);
+    /* box-shadow: 0 0 15px rgba(244, 117, 33, 0.8); */
 }
 
 /* TOGGLE BUTTON */
