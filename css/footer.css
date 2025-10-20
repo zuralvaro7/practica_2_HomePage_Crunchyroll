@@ -64,6 +64,10 @@ hr {
   color: #777;
 }
 
+.separador-footer {
+  border-color:#777;
+}
+
 /* ======== Menú desplegable de idioma ======== */
 .lenguaje {
   position: relative;
