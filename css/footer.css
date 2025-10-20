@@ -1,22 +1,21 @@
 .footer {
-    padding: 40px 20px;
-    margin: 0 30px;
+  padding: 40px 20px;
+  max-width: 1200px;   /* ancho máximo contenido */
+  margin: 0 auto;       /* centra horizontalmente */
 }
 
-.footer-container {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-    gap: 10px;
-    /*Espacio entre columnas*/
-    border-bottom: 1px solid #333;
-    /*Linea de separación*/
-    padding-bottom: 20px;
-}
+    .footer-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 10px;
+      border-bottom: 1px solid #333;
+      padding-bottom: 20px;
+    }
 
-hr {
-    border: 1px solid #333;
-    /*Linea de separación*/
-}
+    hr {
+      border: 1px solid #333;
+      margin-top: 20px;
+    }
 
 .footer-column {
     max-width: 140px;
@@ -119,6 +118,53 @@ hr {
 .lenguaje:hover .lenguaje-menu {
     display: block;
 }
+
+
+  /* ====== TEXTO EXPANDIBLE ====== */
+    .contenedor {
+      display: flex;
+      justify-content: space-between;
+      gap: 60px;
+      margin: 40px 0;
+      overflow: hidden;
+      transition: max-height 0.8s ease;
+    }
+
+    .columna {
+      width: 50%;
+      text-align: justify;
+      color: grey;
+    }
+
+    .texto-expandible.colapsado {
+      max-height: 120px;
+      position: relative;
+    }
+
+    .texto-expandible.colapsado::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 60px;
+      background: linear-gradient(transparent, #000);
+    }
+
+    .menos-detalles {
+      color: grey;
+      font-size: 12px;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: color 0.3s ease;
+      width: fit-content;
+      margin-bottom: 40px;
+    }
+
+    .menos-detalles:hover {
+      color: #fff;
+    }
+
 
 
 @media (max-width: 600px) {
