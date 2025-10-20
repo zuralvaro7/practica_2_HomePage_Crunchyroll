@@ -18,7 +18,7 @@
     font-weight: 600;
 }
 
-input, textarea, button {
+.formulario input, .formulario textarea, .formulario button {
     width: 100%;
     padding: 0.75rem;
     margin-bottom: 1rem;
@@ -27,7 +27,7 @@ input, textarea, button {
     font-size: 1rem;
 }
 
-input:focus, textarea:focus {
+.formulario input:focus, .formulario textarea:focus {
     outline: none;
     border-color: orangered;
 }
