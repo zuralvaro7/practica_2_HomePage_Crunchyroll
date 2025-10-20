@@ -19,9 +19,9 @@
 .hero .btn-naranja {
     background-color: #ff5e00;
     border: none;
-    padding: 15px 30px !important;
-    margin-top: 20px !important;
-    margin-bottom: 20px !important;
+    padding: 15px 30px;
+    margin-top: 20px;
+    margin-bottom: 20px;
 }
 
 .hero .btn-naranja:hover {

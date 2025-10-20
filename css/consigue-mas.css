@@ -55,6 +55,10 @@
     position: relative;
 }
 
+.comprar-planes:hover{
+    background-color: #ff7b2e;
+}
+
 .flecha-arriba {
     rotate: 180deg;
     width: 1.5rem;

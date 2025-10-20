@@ -92,14 +92,14 @@ actualizarFlechas2();
 
 // footer
 
- document.addEventListener("DOMContentLoaded", () => {
-      const texto = document.querySelector(".texto-expandible");
-      const boton = document.getElementById("toggleTexto");
-      let colapsado = true;
+document.addEventListener("DOMContentLoaded", () => {
+    const texto = document.querySelector(".texto-expandible");
+    const boton = document.getElementById("toggleTexto");
+    let colapsado = true;
 
-      boton.addEventListener("click", () => {
+    boton.addEventListener("click", () => {
         colapsado = !colapsado;
         texto.classList.toggle("colapsado", colapsado);
         boton.textContent = colapsado ? "MÁS DETALLES" : "MENOS DETALLES";
-      });
     });
+});
